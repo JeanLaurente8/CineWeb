@@ -1,0 +1,10 @@
+modelo\Pelicula.class
+modelo\ProtagonistaDAO.class
+modelo\CategoriaDAO.class
+modelo\PeliculaDAO.class
+modelo\Categoria.class
+modelo\Conexion.class
+modelo\Protagonista.class
+controlador\PeliculaServlet.class
+controlador\ProtagonistaServlet.class
+controlador\CategoriaServlet.class
